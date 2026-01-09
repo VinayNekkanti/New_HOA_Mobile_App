@@ -102,7 +102,7 @@ const Hero = () => {
               : {}
           }
         >
-          Immersive Sound, Simplified
+          Modern Association Platform
         </motion.h1>
 
         <motion.p
@@ -116,8 +116,7 @@ const Hero = () => {
               : {}
           }
         >
-          Our most recent breakthrough in audio devices blends exceptional audio
-          performance with unparalleled toughness and elegance.
+          For Residents, Vendors and Board Members to simplify managing community associations and save time and reduce operational expenses
         </motion.p>
 
         <motion.div variants={item}>
@@ -132,29 +131,30 @@ const Hero = () => {
         </motion.div>
 
         <motion.div
-          variants={imageAnimation}
-          className="relative md:mt-7"
-          style={
-            isScrolling
-              ? {
-                  y: imageY,
-                  scale: imageScale,
-                }
-              : {}
-          }
-        >
-          <Image
-            src="/images/products/main-product.webp"
-            alt="Sonic Logo"
-            width={644}
-            height={568}
-            priority
-            className="drop-shadow-2xl"
-          />
-        </motion.div>
+  variants={imageAnimation}
+  className="relative md:mt-7"
+  style={
+    isScrolling
+      ? {
+          y: imageY,
+          scale: imageScale,
+        }
+      : {}
+  }
+>
+  <Image
+    src="/images/hoa-hero.png"              // ← YOUR NEW IMAGE
+    alt="HOA Alchemy Platform"              // ← NEW ALT TEXT
+    width={1200}                            // ← ADJUST TO YOUR IMAGE SIZE
+    height={800}                            // ← ADJUST TO YOUR IMAGE SIZE
+    priority
+    className="drop-shadow-2xl"
+  />
+</motion.div>
       </motion.div>
     </section>
   );
 };
 
 export default Hero;
+
