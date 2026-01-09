@@ -3,7 +3,7 @@ import Image from 'next/image';
 const features = [
   {
     icon: '📱',
-    title: 'Seamless Communications',
+    title: 'Seamless Communications, new change',
     gradient: 'from-blue-500 to-cyan-500',
   },
   {
