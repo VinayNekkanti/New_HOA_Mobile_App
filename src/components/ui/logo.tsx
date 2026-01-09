@@ -1,7 +1,7 @@
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+
 interface LogoProps {
   className?: string;
   wrapperClassName?: string;
@@ -11,20 +11,13 @@ const Logo: React.FC<LogoProps> = ({
   className = '',
   wrapperClassName = '',
 }) => {
-
-
   return (
-    <div className={cn(``, wrapperClassName)}>
-    <Link href="/" className={cn(`relative block w-25 h-6`, className)}>
-        <Image
-          src="/layout/logo.svg"
-          alt="Sonic Logo"
-          fill
-          priority
-          className="object-contain"
-        />
-    
-    </Link>
+    <div className={cn('', wrapperClassName)}>
+      <Link href="/" className={cn('flex items-center gap-2', className)}>
+        <span className="text-2xl font-bold bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">
+          HOA Alchemy
+        </span>
+      </Link>
     </div>
   );
 };
